@@ -350,14 +350,14 @@ show_cart:
     test eax, eax
     jz .c2
     print n1, 11
-    mov eax, [cart1]    ; <-- FIX: Reload cart quantity
+    mov eax, [cart1]
     call display_numeric
 .c2:
     mov eax, [cart2]
     test eax, eax
     jz .c3
     print n2, 13
-    mov eax, [cart2]    ; <-- FIX: Reload cart quantity
+    mov eax, [cart2]
     call display_numeric
 .c3:
     mov eax, [cart3]
